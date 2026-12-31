@@ -1,5 +1,5 @@
 {
- "version": "0.8.0",
- "sha256": "420a11dac2cf1281f954cebef57c2aea2f6b3c37ec152b8c1cf59a28b5ff44b2",
- "notes": "The coach works on one skill at a time until it is solid, and its tips stay on screen longer."
+ "version": "0.9.0",
+ "sha256": "b70cb758ac94de5582579ba04cf68597522411af8dd60abf18555fe598dcc943",
+ "notes": "Lessons: eight singing skills, five levels each, with when to come back and how long to expect."
 }
