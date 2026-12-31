@@ -1,5 +1,5 @@
 {
- "version": "0.10.0",
- "sha256": "bea8eb0fba2aa38656548ddf9eaa733610b041f8860c8e5b947a570bf282f00d",
- "notes": "Three Balinese tunings from real gamelans, with their paired shimmer."
+ "version": "0.11.0",
+ "sha256": "0a0de3601a60a020e4580b1e09ba1bbd3543153e523216626610227b82d04ca8",
+ "notes": "Real gamelan: exact measured pitch for every Balinese key, its partner, and a bronze sound."
 }
