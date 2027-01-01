@@ -1,5 +1,5 @@
 {
- "version": "0.12.0",
- "sha256": "3febfc7ef3edb18474faa5956fd63a23cc99156ad27411552ce8e0b3eaebd79d",
- "notes": "Move and resize any section at any time. New sound libraries in the Listen room."
+ "version": "0.13.0",
+ "sha256": "9689349c4cff578e92a888f1a982712643a29f17ec8434b2b7c41d439ad27a6f",
+ "notes": "Fuller sound: songs now play exactly as recorded. New Studio sound cleans up microphone recordings."
 }
