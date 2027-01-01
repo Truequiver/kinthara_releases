@@ -1,5 +1,5 @@
 {
- "version": "0.11.0",
- "sha256": "0a0de3601a60a020e4580b1e09ba1bbd3543153e523216626610227b82d04ca8",
- "notes": "Real gamelan: exact measured pitch for every Balinese key, its partner, and a bronze sound."
+ "version": "0.12.0",
+ "sha256": "3febfc7ef3edb18474faa5956fd63a23cc99156ad27411552ce8e0b3eaebd79d",
+ "notes": "Move and resize any section at any time. New sound libraries in the Listen room."
 }
