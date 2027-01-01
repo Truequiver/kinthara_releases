@@ -1,5 +1,5 @@
 {
- "version": "0.13.0",
- "sha256": "9689349c4cff578e92a888f1a982712643a29f17ec8434b2b7c41d439ad27a6f",
- "notes": "Fuller sound: songs now play exactly as recorded. New Studio sound cleans up microphone recordings."
+ "version": "0.14.0",
+ "sha256": "71a06af3d6a4a0f4fb09cb32ac3ea2bc51f0a861542daedfe9f45da01e411bf6",
+ "notes": "Words under the notes with the vowels to hold. Best take. Join a song on the keys, in its own key. Much less freezing and delay."
 }
