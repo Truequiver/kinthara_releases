@@ -1,5 +1,5 @@
 {
- "version": "0.17.0",
- "sha256": "802eef73a0cf4cdf57d73a75f8ff3c75e6f05de0772f6d51599859c9bdc8910f",
- "notes": "Read along: videos with your words lighting up as you say them, plus caption files and text for posts."
+ "version": "0.18.0",
+ "sha256": "347913635ee0ff5c8710673c439f39c468c7f8585f325f5c0e5e69c8810c2cb0",
+ "notes": "Piano room: plug in a real keyboard by MIDI, record in layers, see every note, and play it back on the piano or with a real Steinway."
 }
