@@ -1,5 +1,5 @@
 {
- "version": "0.18.0",
- "sha256": "347913635ee0ff5c8710673c439f39c468c7f8585f325f5c0e5e69c8810c2cb0",
- "notes": "Piano room: plug in a real keyboard by MIDI, record in layers, see every note, and play it back on the piano or with a real Steinway."
+ "version": "0.19.0",
+ "sha256": "3eb74b42c599e8c1a6e335bb64b9cd2645316df369db29f75396db63936315ad",
+ "notes": "Sample room: popular sounds first, and clips from any recording. The loop has layers, undo and notes you can drag."
 }
